@@ -1,3 +1,14 @@
+# Maven
 target/
+
+# Java
 *.class
+
+# Eclipse
 .settings/
+.project
+.classpath
+.factorypath
+
+# Logs
+*.log
