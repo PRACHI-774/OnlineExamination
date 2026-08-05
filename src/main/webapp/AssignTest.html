@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Assign Subject Exam</title>
+
+<style>
+@charset "UTF-8";
+
+*
+{
+	margin:0px;
+	padding:0px;
+	box-sizing: border-box;
+}
+
+body
+{
+	background-color:#f2f2f2;
+}
+
+/* MAIN CONTAINER */
+.Assign 
+{
+	width:50%;
+	min-height:100px;
+	margin:auto;
+	margin-top:80px;
+	background-color:white;
+	box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+	padding:20px;
+	border-radius:10px;
+}
+
+/* HEADING */
+.Assign
+{
+	text-align:center;
+	margin-bottom:20px;
+}
+
+/* LABEL */
+label
+{
+	width:80%; 
+	margin-left:75px;
+	display:block;
+	font-weight:bold;
+	margin-top:10px;
+}
+
+/* INPUT */
+input
+{
+	width:80%; 
+	height:40px; 
+	margin-left:75px;
+	margin-top:5px;
+	margin-bottom:20px;
+	border:1px solid #ccc;
+	border-radius:5px;
+	padding-left:10px;
+}
+
+/* BUTTON */
+#button
+{
+	background-color:#0d8bf2;
+	border:1px solid #0d8bf2;
+	color:white;
+	width:80%;
+	height:40px;
+	margin-left:75px;
+	cursor:pointer;
+	border-radius:5px;
+	font-weight:bold;
+}
+
+#button:hover
+{
+	background-color:#0a6fc2;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="Exam">
+
+	<h3>Assign Exam to Subject</h3>
+
+	<form action="AssignSubjectExam" method="post">
+
+		<label>Subject ID</label>
+		<input type="number" name="subject_id" required>
+
+		<label>Exam ID</label>
+		<input type="number" name="exam_id" required>
+
+		<input type="submit" id="button" value="Assign Exam">
+
+	</form>
+
+</div>
+
+</body>
+</html>

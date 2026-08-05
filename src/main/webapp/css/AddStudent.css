@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+*
+{
+	margin:0px;
+	padding:0px;
+	box-sizing:border-box;
+}
+
+body
+{
+	background:white;
+	font-family:Arial;
+}
+
+
+.student {
+	width: 40%;
+	margin: 40px auto;
+	background: white;
+	box-shadow: rgba(0,0,0,0.35) 0px 5px 15px;
+	border-radius: 8px;
+	padding: 6px 8px;
+	font-family: Arial;
+}
+
+.student h3 {
+	margin-left:240px;
+	margin-bottom: 5px;
+	font-size: 18px;
+}
+
+.student label {
+	display: block;
+	width: 80%;
+	margin-left:60px;
+	font-size: 12px;
+}
+
+.student input
+ {
+	width: 80%;
+	margin-left:60px;
+	font-size: 12px;
+	height: 40px;
+	
+}
+
+.student select {
+	height: 24px;
+}
+
+.student #button {
+	display: block;
+	width: 80%;
+	margin: 6px auto;
+	background-color: rgb(48,126,222);
+	border: 1px solid #0d8bf2;
+	color: white;
+	height: 26px;
+	font-size: 12px;
+	cursor: pointer;
+}

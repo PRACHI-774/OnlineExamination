@@ -1,0 +1,61 @@
+@charset "UTF-8";
+*{
+	margin:0px;
+	padding:opx;
+	box-sizing: border-box;
+}
+.Subject
+{
+	margin-top:60px;
+	width:30%;
+	height:200px;
+    margin:auto,40px;;
+	background-color:white;
+	box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+   
+}
+h5
+{
+   margin-left:150px;
+  
+   margin-bottom:10px;
+}
+h6
+{
+   margin-left:700px;
+  
+   margin-bottom:10px;
+}
+label {
+	width: 80%;
+	margin-left:45px;
+	margin-top:3px;
+	font-size: 12px;
+}
+
+ input{
+    width: 80%;
+    margin-left: 45px;
+    margin-bottom: 5px;
+    height: 28px;      /* reduced */
+    font-size: 12px;
+    padding: 3px;      /* reduced */
+}
+
+select {
+	width: 80%;
+	margin-left:60px;
+	margin-bottom:0px;
+	height: 40px;
+	font-size: 12px;
+	padding: 5px;
+}
+#button
+{
+	background-color:#0d8bf2;
+	border:1px solid #0d8bf2;
+	color:white;
+}
+.text-white{
+	margin-top:20px;
+}

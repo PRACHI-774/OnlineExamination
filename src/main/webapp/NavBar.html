@@ -1,0 +1,293 @@
+<!-- AdminNavbar.html -->
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>Admin Navbar</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+.navbar
+{
+	background:linear-gradient(to right,#141e30,#243b55);
+	padding:15px 25px;
+	box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.navbar-brand
+{
+	font-size:28px;
+	font-weight:bold;
+	color:#00d4ff !important;
+	letter-spacing:1px;
+}
+
+.nav-link
+{
+	color:white !important;
+	font-size:16px;
+	font-weight:500;
+	margin-left:10px;
+	transition:0.3s;
+	border-radius:8px;
+	padding:8px 12px !important;
+}
+
+.nav-link:hover
+{
+	background:rgba(255,255,255,0.15);
+	color:#00d4ff !important;
+	transform:translateY(-2px);
+}
+
+.logout
+{
+	background:#ff4d4d;
+	border-radius:8px;
+}
+
+.logout:hover
+{
+	background:#ff1a1a;
+	color:white !important;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+<div class="container-fluid">
+
+<a class="navbar-brand" href="#">
+<i class="fa-solid fa-graduation-cap"></i>
+Online Exam
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+href="#"
+id="studentDropdown"
+role="button"
+data-bs-toggle="dropdown">
+
+<i class="fa-solid fa-users"></i>
+Student
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+<a class="dropdown-item" href="AddStudent">
+<i class="fa-solid fa-user-plus"></i>
+Add Student
+</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="ViewStudent">
+<i class="fa-solid fa-eye"></i>
+View Student
+</a>
+</li>
+
+</ul>
+
+</li>
+
+
+<!-- Subject Dropdown -->
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+href="#"
+id="subjectDropdown"
+role="button"
+data-bs-toggle="dropdown">
+
+<i class="fa-solid fa-book"></i>
+Subject
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+<a class="dropdown-item" href="AddSubject">
+<i class="fa-solid fa-book-medical"></i>
+Add Subject
+</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="ViewSubject">
+<i class="fa-solid fa-book-open"></i>
+View Subject
+</a>
+</li>
+
+</ul>
+
+</li>
+
+
+<!-- Exam Dropdown -->
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+href="#"
+id="examDropdown"
+role="button"
+data-bs-toggle="dropdown">
+
+<i class="fa-solid fa-file-lines"></i>
+Exam
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+<a class="dropdown-item" href="AddExam">
+<i class="fa-solid fa-file-circle-plus"></i>
+Add Exam
+</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="ViewExam">
+<i class="fa-solid fa-eye"></i>
+View Exam
+</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="AssignSubjectExam">
+<i class="fa-solid fa-link"></i>
+Assign Test
+</a>
+</li>
+
+</ul>
+
+</li>
+
+
+<!-- Question Dropdown -->
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+href="#"
+id="questionDropdown"
+role="button"
+data-bs-toggle="dropdown">
+
+<i class="fa-solid fa-circle-question"></i>
+Question
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+<a class="dropdown-item" href="AddQuestion">
+<i class="fa-solid fa-plus"></i>
+Add Question
+</a>
+</li>
+
+<li>
+<a class="dropdown-item" href="ViewQuestion">
+<i class="fa-solid fa-list"></i>
+View Question
+</a>
+</li>
+
+</ul>
+
+</li>
+
+
+<!-- Result Dropdown -->
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+href="#"
+id="resultDropdown"
+role="button"
+data-bs-toggle="dropdown">
+
+<i class="fa-solid fa-square-poll-vertical"></i>
+Result
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li>
+<a class="dropdown-item" href="ViewResultAdmin">
+<i class="fa-solid fa-eye"></i>
+View Result
+</a>
+</li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="AssignSubjectExam">
+<i class="fa-solid fa-list"></i>
+Assign Exam
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link logout" href="adminlogout">
+<i class="fa-solid fa-right-from-bracket"></i>
+Logout
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
